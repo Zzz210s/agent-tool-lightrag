@@ -1,0 +1,21 @@
+# Local runtimes, downloaded tools and model weights (not part of the repository)
+.venv/
+llama.cpp/
+models/
+data/
+logs/
+
+# Local configuration and secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
